@@ -29,3 +29,8 @@ test/fixtures/
 
 # Built copy served to the browser test runner. Never part of the repo.
 .e2e-dist/
+
+# Local secrets
+.env
+.env.*
+!.env.example
